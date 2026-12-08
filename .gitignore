@@ -1,0 +1,48 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node / TypeScript dependencies and compiler output
+node_modules/
+*.tsbuildinfo
+
+# Build and packaging output
+build/
+dist/
+*.spec
+
+# Local application state and user data
+StudyHub_Data/
+StudyHub_Backups/
+StudyHub_Files/
+StudyHub_Sounds/
+StudyHub_Converted_PDFs/
+StudyHub_Exports/
+StudyHub_Zen_Videos/
+database.json
+*.db
+*.db-shm
+*.db-wal
+
+# Embedded browser profile and AI-tool temporary workspace
+webview_data/
+.aistudio/
+
+# Runtime logs and temporary files
+*.log
+*.tmp
+.write_test
+
+# Local secrets; keep the documented example template
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
